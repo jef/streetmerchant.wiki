@@ -5,5 +5,6 @@
 ## Installation
 
 - [macOS](https://github.com/jef/nvidia-snatcher/wiki/macOS)
-- [Linux](https://github.com/jef/nvidia-snatcher/wiki/Linux)
+- Linux
+    - [Debian based](https://github.com/jef/nvidia-snatcher/wiki/Linux:-Debian-based)
 - [Windows](https://github.com/jef/nvidia-snatcher/wiki/Windows)
