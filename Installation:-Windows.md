@@ -23,4 +23,4 @@ At any point you want the program to stop, use <kbd>Ctrl</kbd> + <kbd>C</kbd>.
 
 ---
 
-For further customization, visit the [`README.md`](https://github.com/jef/nvidia-snatcher#customization)
+For further customization, visit the [`README.md`#customization](https://github.com/jef/nvidia-snatcher#customization)
