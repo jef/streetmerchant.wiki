@@ -21,6 +21,10 @@ At any point you want the program to stop, use <kbd>Ctrl</kbd> + <kbd>C</kbd>.
 - Type `git pull origin main`
 - Type `npm run start`
 
+### Extras
+
+It may be helpful to unhide file extensions. Winzip has a [good article](https://support.winzip.com/hc/en-us/articles/115011457948-How-to-configure-Windows-to-show-file-extensions-and-hidden-files) on this.
+
 ---
 
 For further customization, visit the [`README.md#customization`](https://github.com/jef/nvidia-snatcher#customization) for the most up-to-date settings.
