@@ -32,3 +32,13 @@ First, you're going to need to copy the `.env.example` to `.env`. The current op
 | `STORES` | List of [stores](#Supported-stores) you want to be scraped; optional, default: `nvidia` |
 
 > :point_right: If you have multi-factor authentication (MFA), you will need to create an [app password](https://myaccount.google.com/apppasswords) and use this instead of your Gmail password.
+
+#### Supported stores
+
+| **Store name** | **Store name environment variable** |
+|:---:|:---:|
+| Best Buy | `bestbuy`|
+| B&H | `bandh`|
+| EVGA | `evga`|
+| Newegg | `newegg`|
+| Nvidia | `nvidia`|
