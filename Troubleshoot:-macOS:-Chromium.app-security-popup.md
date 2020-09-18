@@ -1,4 +1,4 @@
-If you're getting a window like this:
+If you're getting a popup like this:
 
 ![image](https://user-images.githubusercontent.com/12074633/93616357-a36bf180-f9a2-11ea-82fa-da2a44807802.png)
 
