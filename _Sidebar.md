@@ -15,4 +15,4 @@
 
 ## Troubleshooting
 
-- [Nvidia](https://github.com/jef/nvidia-snatcher/wiki/APIs:-Nividia)
+- [Verify email notification works](https://github.com/jef/nvidia-snatcher/wiki/Verify-Email-Notification-Works)
