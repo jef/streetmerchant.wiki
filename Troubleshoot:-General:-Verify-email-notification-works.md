@@ -1,4 +1,4 @@
-### **You must have a Gmail account to send emails.**
+### You must have a Gmail account to send emails.
 
 - Navigate to your `nvidia-snatcher` folder (example: C:\nvidia-snatcher)
 - Open the `src` folder
