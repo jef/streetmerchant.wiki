@@ -12,3 +12,7 @@
 ## APIs
 
 - [Nvidia](https://github.com/jef/nvidia-snatcher/wiki/APIs:-Nividia)
+
+## Troubleshooting
+
+- [Verify email notification works](https://github.com/jef/nvidia-snatcher/wiki/)
