@@ -12,5 +12,5 @@
 
 ### I saw the alert and a browser opened to Google, but I didn't get an email. 
 
-- Verify if you are using 2FA (Two Factor Authentication).  **If you are using 2F, you will need to create an [app password](https://myaccount.google.com/apppasswords) and use this instead of your Gmail password.**
+- Verify if you are using 2FA (Two Factor Authentication).  **If you are using 2FA, you will need to create an [app password](https://myaccount.google.com/apppasswords) and use this instead of your Gmail password.**
 - I you are not using 2FA verify your email address and password are properly input into your `.env` file`EMAIL_USERNAME="youremailhere@gmail.com"` `EMAIL_PASSWORD="yourpasswordhere"`
