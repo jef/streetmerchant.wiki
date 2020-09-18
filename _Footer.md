@@ -1,0 +1,1 @@
+ℹ️ Go back to [Home](https://github.com/jef/nvidia-snatcher/wiki)
