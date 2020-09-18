@@ -17,4 +17,4 @@
 
 ### macOS
 
-- [`Chromium.app` Security Window](https://github.com/jef/nvidia-snatcher/wiki/Troubleshoot:-macOS:-Chromium.app-Security-Window)
+- [`Chromium.app` security popup](https://github.com/jef/nvidia-snatcher/wiki/Troubleshoot:-macOS:-Chromium.app-security-popup)
