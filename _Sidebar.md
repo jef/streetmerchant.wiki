@@ -1,6 +1,6 @@
 ## General
 
-- [Background](#Background)
+- [Background](wiki/Background)
 
 ## Installation
 
