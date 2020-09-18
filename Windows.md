@@ -16,7 +16,7 @@ At any point you want the program to stop, use <kbd>Ctrl</kbd> + <kbd>C</kbd>.
 ### Windows Bot Update
 
 - End the bot by pressing <kbd>Ctrl</kbd> + <kbd>C</kbd>.
-- Type `git pull origin master`
+- Type `git pull origin main`
 - Type `npm run start`
 
 ### Customization
