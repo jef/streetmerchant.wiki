@@ -10,3 +10,17 @@ Windows Installation:
 - Edit `.env` file to your liking using notepad or simliar and save
     - More on this in [customization](#Customization)
 - In Windows Command Prompt type `npm run start` from the `C:\nvidia-snatcher\` directory
+
+### Customization
+
+There is not much to configure (as of now), but there are some options that you can choose to utilize.
+
+First, you're going to need to copy the `.env.example` to `.env`. The current options are:
+
+| **Environment variable** | **Description** |
+|:---:|:---:|
+| `EMAIL_USERNAME` | Gmail address; e.g. `jensen.robbed.us@gmail.com` |
+| `EMAIL_PASSWORD` | Gmail password; see below if you have MFA |
+| `STORES` | List of [stores](#Supported-stores) you want to be scraped; optional, default: `nvidia` |
+
+> :point_right: If you have multi-factor authentication (MFA), you will need to create an [app password](https://myaccount.google.com/apppasswords) and use this instead of your Gmail password.
