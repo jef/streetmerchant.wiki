@@ -17,7 +17,7 @@
 
 ### General
 
-- [Verify email notification works](https://github.com/jef/nvidia-snatcher/wiki/Verify-Email-Notification-Works)
+- [Verify email notification works](https://github.com/jef/nvidia-snatcher/wiki/Troubleshoot:-General:-Verify-email-notification-works)
 
 ### macOS
 
