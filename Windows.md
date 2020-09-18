@@ -5,6 +5,7 @@
 - Open Windows Comand Prompt
 - Type `CD C:\` to change directory to the root C: drive
 - Type `git clone https://github.com/jef/nvidia-snatcher.git`
+- Type `npm install`
 - Navigate to the newly created `C:\nvidia-snatcher\` in Windows Explorer
 - Rename the file `.env.example` to `.env`
 - Edit `.env` file to your liking using notepad or similar and save
