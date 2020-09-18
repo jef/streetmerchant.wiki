@@ -1,4 +1,4 @@
-### Installation
+## Installation
 
 - Download & Install [Node.js 14](https://nodejs.org/en/)
 - Download & Install [git](https://git-scm.com/)
@@ -15,13 +15,13 @@
 
 At any point you want the program to stop, use <kbd>Ctrl</kbd> + <kbd>C</kbd>.
 
-### Bot Update
+## Bot Update
 
 - End the bot by pressing <kbd>Ctrl</kbd> + <kbd>C</kbd>.
 - Type `git pull origin main`
 - Type `npm run start`
 
-### Customization
+## Customization
 
 There is not much to configure (as of now), but there are some options that you can choose to utilize.
 
@@ -35,7 +35,7 @@ First, you're going to need to copy the `.env.example` to `.env`. The current op
 
 > :point_right: If you have multi-factor authentication (MFA), you will need to create an [app password](https://myaccount.google.com/apppasswords) and use this instead of your Gmail password.
 
-#### Supported stores
+### Supported stores
 
 | **Store name** | **Store name environment variable** |
 |:---:|:---:|
