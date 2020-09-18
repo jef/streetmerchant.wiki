@@ -9,4 +9,6 @@
     - [Debian based](https://github.com/jef/nvidia-snatcher/wiki/Linux:-Debian-based)
 - [Windows](https://github.com/jef/nvidia-snatcher/wiki/Windows)
 
-## [Nvidia APIs](https://github.com/jef/nvidia-snatcher/wiki/Nvidia-APIs)
+## APIs
+
+- Nvidia
