@@ -11,4 +11,4 @@
 
 ## APIs
 
-- Nvidia
+- [Nvidia](https://github.com/jef/nvidia-snatcher/wiki/APIs:-Nividia)
