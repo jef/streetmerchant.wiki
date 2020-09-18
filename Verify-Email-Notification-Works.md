@@ -4,7 +4,7 @@
 - Open the `src` folder
 - Open the `store` folder
 - Edit `evga.ts` with notepad or your text editor of choice
-- Replace `url: 'https://www.evga.com/products/productlist.aspx?type=0&family=GeForce+30+Series+Family&chipset=RTX+3080',` on line 9 with `https://www.google.com` and save
+- Replace `url: '**https://www.evga.com/products/productlist.aspx?type=0&family=GeForce+30+Series+Family&chipset=RTX+3080**',` on line 9 with `https://www.google.com` and save
 - Stop the bot from running with with <kbd>Ctrl</kbd> + <kbd>C</kbd>
 - Type `npm run start`
 - You should receive a notification that there is an EVGA card in stock and a browser window will open.  Check your email.
