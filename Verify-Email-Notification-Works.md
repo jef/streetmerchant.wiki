@@ -1,4 +1,4 @@
-**You must have a Gmail account to send emails.**
+### **You must have a Gmail account to send emails.**
 
 - Navigate to your `nvidia-snatcher` folder (example: C:\nvidia-snatcher)
 - Open the `src` folder
@@ -14,3 +14,7 @@
 
 - Verify if you are using 2FA (Two Factor Authentication).  **If you are using 2FA, you will need to create an [app password](https://myaccount.google.com/apppasswords) and use this instead of your Gmail password.**
 - I you are not using 2FA verify your email address and password are properly input into your `.env` file`EMAIL_USERNAME="youremailhere@gmail.com"` `EMAIL_PASSWORD="yourpasswordhere"`
+
+### I didn't see an alert and no browser opened.
+
+- Verify the configuration of your `evga.ts` file be sure the Google URL is properly formatted
