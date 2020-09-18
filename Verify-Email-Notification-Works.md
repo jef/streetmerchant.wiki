@@ -8,6 +8,7 @@
 - Stop the bot from running with with <kbd>Ctrl</kbd> + <kbd>C</kbd>
 - Type `npm run start`
 - You should receive a notification that there is an EVGA card in stock and a browser window will open.  Check your email.
+- **Do not forget to change your EVGA URL back and restart the bot!**
 
 ### I saw the alert and a browser opened to Google, but I didn't get an email. 
 
