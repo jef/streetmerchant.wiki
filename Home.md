@@ -1,4 +1,4 @@
-# nvidia-snatcher
+## General
 
 - [Background](#Background)
 
