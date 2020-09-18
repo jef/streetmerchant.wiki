@@ -10,7 +10,7 @@
 - Navigate to the newly created `C:\nvidia-snatcher\` in Windows Explorer
 - Rename the file `.env.example` to `.env`
 - Edit `.env` file to your liking using notepad or similar and save
-    - More on this in [customization](#Customization)
+    - More on this in [`README.md#customization`](https://github.com/jef/nvidia-snatcher#customization)
 - In Windows Command Prompt type `npm run start` from the `C:\nvidia-snatcher\` directory
 
 At any point you want the program to stop, use <kbd>Ctrl</kbd> + <kbd>C</kbd>.
