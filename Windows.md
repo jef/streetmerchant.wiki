@@ -1,4 +1,4 @@
-### Windows Installation:
+### Installation
 
 - Download & Install [Node.js 14](https://nodejs.org/en/)
 - Download & Install [git](https://git-scm.com/)
@@ -15,7 +15,7 @@
 
 At any point you want the program to stop, use <kbd>Ctrl</kbd> + <kbd>C</kbd>.
 
-### Windows Bot Update
+### Bot Update
 
 - End the bot by pressing <kbd>Ctrl</kbd> + <kbd>C</kbd>.
 - Type `git pull origin main`
