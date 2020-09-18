@@ -1,5 +1,3 @@
-## nvidia-snatcher wiki
-
 Welcome! I hope this wiki guides you to a new Nvidia card 🎉 
 
 ### Background
