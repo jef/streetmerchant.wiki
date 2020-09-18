@@ -15,4 +15,10 @@
 
 ## Troubleshooting
 
+### General
+
 - [Verify email notification works](https://github.com/jef/nvidia-snatcher/wiki/Verify-Email-Notification-Works)
+
+### macOS
+
+- [`Chromium.app` Security Window]()
