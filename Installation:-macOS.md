@@ -1,5 +1,3 @@
-## Installation
-
 [Instructions](https://github.com/jef/nvidia-snatcher#installation-and-prerequisites) on the `README.md` should be sufficient, but there is one catch:
 
 If you're getting a window like this:
