@@ -1,9 +1,14 @@
 ## General
 
-- [Background](wiki/Background)
+- [Background](https://github.com/jef/nvidia-snatcher/wiki/Background)
 
 ## Installation
 
-- [macOS](#macOS)
-- [Linux](#Linux)
-- [Windows](#Windows)
+- [macOS](https://github.com/jef/nvidia-snatcher/wiki/macOS)
+- Linux
+    - [Debian based](https://github.com/jef/nvidia-snatcher/wiki/Linux:-Debian-based)
+- [Windows](https://github.com/jef/nvidia-snatcher/wiki/Windows)
+
+## APIs
+
+- [Nvidia](https://github.com/jef/nvidia-snatcher/wiki/APIs:-Nividia)
