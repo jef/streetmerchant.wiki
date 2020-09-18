@@ -21,26 +21,6 @@ At any point you want the program to stop, use <kbd>Ctrl</kbd> + <kbd>C</kbd>.
 - Type `git pull origin main`
 - Type `npm run start`
 
-## Customization
+---
 
-There is not much to configure (as of now), but there are some options that you can choose to utilize.
-
-First, you're going to need to copy the `.env.example` to `.env`. The current options are:
-
-| **Environment variable** | **Description** |
-|:---:|:---:|
-| `EMAIL_USERNAME` | Gmail address; e.g. `jensen.robbed.us@gmail.com` |
-| `EMAIL_PASSWORD` | Gmail password; see below if you have MFA |
-| `STORES` | List of [stores](#Supported-stores) you want to be scraped; optional, default: `bestbuy,bandh,nvidia` |
-
-> :point_right: If you have multi-factor authentication (MFA), you will need to create an [app password](https://myaccount.google.com/apppasswords) and use this instead of your Gmail password.
-
-### Supported stores
-
-| **Store name** | **Store name environment variable** |
-|:---:|:---:|
-| Best Buy | `bestbuy`|
-| B&H | `bandh`|
-| EVGA | `evga`|
-| Newegg | `newegg`|
-| Nvidia | `nvidia`|
+For further customization, visit the [`README.md`](https://github.com/jef/nvidia-snatcher#customization)
