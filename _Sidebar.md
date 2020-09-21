@@ -20,3 +20,5 @@
 - [`Chromium.app` security popup](https://github.com/jef/nvidia-snatcher/wiki/Troubleshoot:-macOS:-Chromium.app-security-popup)
 
 ## FAQ
+
+- [What is my regions product id (for Nvidia.com)](https://github.com/jef/nvidia-snatcher/wiki/For-Nvidia-site-what-product-id-is-for-my-region-xx_XX)
