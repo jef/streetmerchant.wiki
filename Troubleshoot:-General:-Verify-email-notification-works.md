@@ -1,3 +1,12 @@
+# New instructions
+
+- Navigate to your `nvidia-snatcher` folder (example: `C:\nvidia-snatcher` or `/Users/username/nvidia-snatcher`)
+- Run `npm run test:notification`
+
+---
+
+# Old instructions
+
 ### You must have a Gmail account to send emails.
 
 - Navigate to your `nvidia-snatcher` folder (example: C:\nvidia-snatcher)
