@@ -19,6 +19,7 @@ At any point you want the program to stop, use <kbd>Ctrl</kbd> + <kbd>C</kbd>.
 
 - End the bot by pressing <kbd>Ctrl</kbd> + <kbd>C</kbd>.
 - Type `git pull origin main`
+- Type `npm install` (only required if there are new dependencies)
 - Type `npm run start`
 
 ### Extras
