@@ -28,7 +28,7 @@ jef
 ### General
 
 - [Verify email notification works](https://github.com/jef/nvidia-snatcher/wiki/Troubleshoot:-General:-Verify-email-notification-works)
-- [How do I get the latest code?](https://github.com/jef/nvidia-snatcher/wiki/Troubleshoot:-General:-How-do-I-get-the-latest-code)
+- [Getting the latest code](https://github.com/jef/nvidia-snatcher/wiki/Troubleshoot:-General:-Getting-the-latest-code)
 
 ### macOS
 
