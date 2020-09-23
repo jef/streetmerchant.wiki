@@ -22,6 +22,13 @@ At any point you want the program to stop, use <kbd>Ctrl</kbd> + <kbd>C</kbd>.
 - Type `npm install` (only required if there are new dependencies)
 - Type `npm run start`
 
+## Audio Notifications
+
+This is required to make audio notifications work in Windows
+
+- Download mpg123 https://sourceforge.net/projects/mpg123/files/latest/download
+- Extract all files into your `C:\nvidia-snatcher\`
+
 ### Extras
 
 It may be helpful to show file extensions. Winzip has a [good article](https://support.winzip.com/hc/en-us/articles/115011457948-How-to-configure-Windows-to-show-file-extensions-and-hidden-files) on this.
