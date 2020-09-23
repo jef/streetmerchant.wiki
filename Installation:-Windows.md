@@ -28,6 +28,10 @@ This is required to make audio notifications work in Windows
 
 - Download [cmdmp3 binaries](https://discordapp.com/channels/756303724095471617/756490034500075641/758354851099967510)
 - Extract all .exe files directly into your `C:\nvidia-snatcher\`
+- Place your notification sound in your `C:\nvidia-snatcher\`
+- Update your `.env` to include `PLAY_SOUND=soundname.wav`
+- Save your `.env`
+- Restart the bot with <kbd>Ctrl</kbd> + <kbd>C</kbd> then `npm start run`
 
 ### Extras
 
