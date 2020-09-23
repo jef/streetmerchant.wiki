@@ -26,7 +26,7 @@ At any point you want the program to stop, use <kbd>Ctrl</kbd> + <kbd>C</kbd>.
 
 This is required to make audio notifications work in Windows
 
-- Download [mpg123 binaries](http://mpg123.de/download/win64/1.26.3/mpg123-1.26.3-static-x86-64.zip)
+- Download [cmdmp3 binaries](https://discordapp.com/channels/756303724095471617/756490034500075641/758354851099967510)
 - Extract all .exe files directly into your `C:\nvidia-snatcher\`
 
 ### Extras
