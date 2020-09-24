@@ -26,7 +26,7 @@ At any point you want the program to stop, use <kbd>Ctrl</kbd> + <kbd>C</kbd>.
 
 This is required to make audio notifications work in Windows
 
-- Download [cmdmp3 binaries](https://discordapp.com/channels/756303724095471617/756490034500075641/758354851099967510)
+- Download [cmdmp3 binaries](http://www.mailsend-online.com/wp/cmdmp3new.zip)
 - Extract all .exe files directly into your `C:\nvidia-snatcher\`
 - Place your notification sound in your `C:\nvidia-snatcher\`
 - Update your `.env` to include `PLAY_SOUND=soundname.wav` (supported file types: wav, mp3, flac)
