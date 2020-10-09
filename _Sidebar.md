@@ -3,6 +3,7 @@
 - [macOS](https://github.com/jef/nvidia-snatcher/wiki/Installation:-macOS)
 - Linux
     - [Debian based](https://github.com/jef/nvidia-snatcher/wiki/Installation:-Linux:-Debian-based)
+    - [Raspberry Pi OS](https://github.com/jef/nvidia-snatcher/wiki/Installation:-Linux:-Raspberry-Pi-OS)
 - [Windows](https://github.com/jef/nvidia-snatcher/wiki/Installation:-Windows)
 
 ## APIs
