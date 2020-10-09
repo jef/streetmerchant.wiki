@@ -9,7 +9,7 @@ sudo apt upgrade
 sudo apt install git nodejs
 ```
 
-Install as per instructions on `README.md`.
+### Installation
 
 Configure following before typing `npm run start` to start:
 
