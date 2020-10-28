@@ -6,10 +6,6 @@
     - [Raspberry Pi OS](https://github.com/jef/nvidia-snatcher/wiki/Installation:-Linux:-Raspberry-Pi-OS)
 - [Windows](https://github.com/jef/nvidia-snatcher/wiki/Installation:-Windows)
 
-## APIs
-
-- [Nvidia](https://github.com/jef/nvidia-snatcher/wiki/APIs:-Nividia)
-
 ## Troubleshoot
 
 ### General
