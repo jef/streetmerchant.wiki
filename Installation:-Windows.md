@@ -1,6 +1,6 @@
 ## Installation
 
-- Download & Install [Node.js 15](https://nodejs.org/en/)
+- Download & Install [Node.js 14](https://nodejs.org/en/)
 - Download & Install [git](https://git-scm.com/)
 - Open Windows Comand Prompt
 - Type `CD C:\` to change directory to the root C: drive
