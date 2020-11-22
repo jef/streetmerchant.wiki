@@ -2,11 +2,23 @@ After the following, `nvidia-snatcher` is running on my Raspberry Pi 3B on Raspb
 
 ### Prerequisites
 
+**Raspberry Pi**
+
 ```sh
 curl -sL https://deb.nodesource.com/setup_14.x | sudo -E bash -
 sudo apt update
 sudo apt upgrade
 sudo apt install git nodejs
+```
+
+**Raspberry Pi Zero**
+
+Unfortunately, the Raspberry Pi Zero is an arm6l device, so Node is not officially supported after v10. So, we need to install Node 14 via the [Node.js Unofficial Builds Project](https://unofficial-builds.nodejs.org/).
+
+```sh
+wget https://unofficial-builds.nodejs.org/download/release/v14.15.1/node-v14.15.1-linux-armv6l.tar.gz
+tar -xzf node-v14.15.1-linux-armv6l.tar.gz
+sudo cp -r node-v14.15.1-linux-armv6l/* /usr/local/
 ```
 
 ### Installation
