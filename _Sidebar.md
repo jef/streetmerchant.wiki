@@ -3,6 +3,7 @@
 - [macOS](https://github.com/jef/nvidia-snatcher/wiki/Installation:-macOS)
 - Linux
     - [Debian based](https://github.com/jef/nvidia-snatcher/wiki/Installation:-Linux:-Debian-based)
+    - [Heroku](https://github.com/jef/streetmerchant/wiki/Installation:-Linux:-Heroku)
     - [Raspberry Pi OS](https://github.com/jef/nvidia-snatcher/wiki/Installation:-Linux:-Raspberry-Pi-OS)
 - [Windows](https://github.com/jef/nvidia-snatcher/wiki/Installation:-Windows)
 
@@ -12,7 +13,6 @@
 
 - [Getting the latest code](https://github.com/jef/nvidia-snatcher/wiki/Troubleshoot:-General:-Getting-the-latest-code)
 - [Verify email notification works](https://github.com/jef/nvidia-snatcher/wiki/Troubleshoot:-General:-Verify-email-notification-works)
-- [Microcenter local store IDs](https://github.com/jef/nvidia-snatcher/wiki/Microcenter-StoreIDs)
 
 ### macOS
 
