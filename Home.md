@@ -29,3 +29,9 @@ jef
 ### macOS
 
 - [`Chromium.app` security popup](https://github.com/jef/nvidia-snatcher/wiki/Troubleshoot:-macOS:-Chromium.app-security-popup)
+
+## Help
+
+### Configuration
+
+- [Adding a store](https://github.com/jef/streetmerchant/wiki/Help:-Configuration:-Adding-a-store)
