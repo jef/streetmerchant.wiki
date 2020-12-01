@@ -2,9 +2,33 @@
 
 In the following examples, I will be using "NewStore" as the store I'm wanting to add.
 
+## Creating a store file
+
 First, create a TypeScript file in `src/store/model`. In this example, I'll create a file named `new-store.ts`. At this point, you can copy and paste any of the other stores and change accordingly.
 
-Second, you'll want to add the new store to `src/store/model/index.ts`. This is what it will look like:
+### How to grab a container (aka selector)
+
+For the containers, what you'll wanna do is use <kbd>F12</kbd> on the site you want to Inspect and click this button
+
+![image](https://user-images.githubusercontent.com/12074633/100685326-2669da80-334a-11eb-93a9-8ac2c659f5f3.png)
+
+Hover over the item you want and it should give you the context: 
+
+![image](https://user-images.githubusercontent.com/12074633/100685310-1e119f80-334a-11eb-91aa-b77b0ff6c2b1.png)
+
+You can also right-click on any website element and select 'Inspect'. That should also give you the same results.
+
+Some people will decide to choose a parent element as it can be unique. Like this case!
+
+I'd rather use `.button spin-button prod-ProductCTA--primary button--primary` instead of `.spin-button-children` as there are probably other elements on the page that are also `.spin-button-children`.
+
+The reason why we use these selectors anyway is to wait for the webpage to load these specific elements, to help eliminate false positives.
+
+## Updating the models
+
+You'll now want to add the new store to `src/store/model/index.ts`.
+
+This is what it will look like:
 
 ```diff
 --- a/src/store/model/index.ts
@@ -27,7 +51,9 @@ Second, you'll want to add the new store to `src/store/model/index.ts`. This is 
  	[Nvidia.name, Nvidia],
 ```
 
-After that, you're pretty much set. If you plan on adding new models or series, you will have to add them to `src/store/model/store.ts`. Here's an example:
+After that, you're pretty much set. If you plan on adding new models or series, you will have to add them to `src/store/model/store.ts`.
+
+Here's an example:
 
 ```diff
 --- a/src/store/model/store.ts
