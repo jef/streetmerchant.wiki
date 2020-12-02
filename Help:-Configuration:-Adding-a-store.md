@@ -20,7 +20,7 @@ You can also right-click on any website element and select 'Inspect'. That shoul
 
 Some people will decide to choose a parent element as it can be unique. Like this case!
 
-I'd rather use `.button spin-button prod-ProductCTA--primary button--primary` instead of `.spin-button-children` as there are probably other elements on the page that are also `.spin-button-children`.
+I'd rather use `.button.spin-button.prod-ProductCTA--primary.button--primary` instead of `.spin-button-children` as there are probably other elements on the page that are also `.spin-button-children`.
 
 The reason why we use these selectors anyway is to wait for the webpage to load these specific elements, to help eliminate false positives.
 
@@ -85,3 +85,7 @@ Here's an example:
 ```
 
 And voila! You're done! If you'd like to contribute to the project, feel free to create a [Pull Request](https://github.com/jef/streetmerchant/compare)! Don't forget to add the store (and brand, model, and series if you added) to the `README.md`.
+
+---
+
+[Here's an example](https://github.com/jef/streetmerchant/commit/af96c5f2e808af7496f3c3299e4cf173105de48b) that got pulled in.
