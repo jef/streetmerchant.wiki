@@ -24,6 +24,10 @@ I'd rather use `.button.spin-button.prod-ProductCTA--primary.button--primary` in
 
 The reason why we use these selectors anyway is to wait for the webpage to load these specific elements, to help eliminate false positives.
 
+For easily getting the selector, you can also copy it by right clicking on the tag, Copy > Copy selector
+
+![image](https://user-images.githubusercontent.com/12074633/100933096-d2323800-34ba-11eb-8f06-d106f43b7ad3.png)
+
 ## Updating the models
 
 You'll now want to add the new store to `src/store/model/index.ts`.
