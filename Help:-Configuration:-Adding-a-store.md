@@ -1,4 +1,4 @@
-> 👉 This is subject to change in the near future
+> 👉 This is subject to change in the future
 
 In the following examples, I will be using "NewStore" as the store I'm wanting to add.
 
