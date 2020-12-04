@@ -35,3 +35,7 @@ jef
 ### Configuration
 
 - [Adding a store](https://github.com/jef/streetmerchant/wiki/Help:-Configuration:-Adding-a-store)
+
+### Notification
+
+- [Discord](https://github.com/jef/streetmerchant/wiki/Help:-Notification:-Discord)
