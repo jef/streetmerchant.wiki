@@ -14,7 +14,7 @@ This will open a browser and run streetmerchant. Note that this isn't a great so
 
 ### Option 3
 
-As a last case scenario, use `PUPPETEER_EXECUTABLE_PATH`. This will use your computer's Chrome browser.
+As a last case scenario, use `PUPPETEER_EXECUTABLE_PATH`. This will use your computer's Chrome browser. You can run this is headless or headful mode.
 
 > From the puppeteer doc:
 >
