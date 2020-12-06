@@ -1,3 +1,7 @@
+[:house: Home](https://github.com/jef/streetmerchant/wiki)
+
+---
+
 ## Installation
 
 - [macOS](https://github.com/jef/nvidia-snatcher/wiki/Installation:-macOS)
