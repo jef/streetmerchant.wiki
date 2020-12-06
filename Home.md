@@ -23,6 +23,7 @@ jef
 
 ### General
 
+- [Captcha](https://github.com/jef/streetmerchant/wiki/Troubleshoot:-General:-Captcha)
 - [Getting the latest code](https://github.com/jef/nvidia-snatcher/wiki/Troubleshoot:-General:-Getting-the-latest-code)
 - [Verify email notification works](https://github.com/jef/nvidia-snatcher/wiki/Troubleshoot:-General:-Verify-email-notification-works)
 
