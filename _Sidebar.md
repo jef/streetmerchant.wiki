@@ -1,4 +1,4 @@
-> [:house: Home](https://github.com/jef/streetmerchant/wiki)
+[:house: Home](https://github.com/jef/streetmerchant/wiki)
 
 ## Installation
 
