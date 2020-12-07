@@ -7,12 +7,6 @@
     - [Raspberry Pi OS](https://github.com/jef/nvidia-snatcher/wiki/Installation:-Linux:-Raspberry-Pi-OS)
 - [Windows](https://github.com/jef/nvidia-snatcher/wiki/Installation:-Windows)
 
-## Troubleshoot
-
-### macOS
-
-- [`Chromium.app` security popup](https://github.com/jef/nvidia-snatcher/wiki/Troubleshoot:-macOS:-Chromium.app-security-popup)
-
 ## Help
 
 ### Configuration
