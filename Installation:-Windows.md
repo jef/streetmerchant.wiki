@@ -10,7 +10,7 @@
 - Navigate to the newly created `C:\streetmerchant\` in Windows Explorer
 - Type `COPY .env-example .env`
 - Edit `.env` file to your liking using notepad or similar and save
-    - More on this in [`README.md#customization`](https://github.com/jef/streetmerchant#customization)
+    - More on this on https://jef.codes/streetmerchant/getting-started/#customization
 - In Windows Command Prompt type `npm run start` from the `C:\streetmerchant\` directory
 
 At any point you want the program to stop, use <kbd>Ctrl</kbd> + <kbd>C</kbd>.
