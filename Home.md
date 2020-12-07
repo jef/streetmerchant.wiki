@@ -1,8 +1,5 @@
-## Installation
+# Community based wiki
 
-- Linux
-    - [Debian based](https://github.com/jef/nvidia-snatcher/wiki/Installation:-Linux:-Debian-based)
-    - [CentOS](https://github.com/jef/streetmerchant/wiki/Installation:-Linux:-CentOS)
-    - [Heroku](https://github.com/jef/streetmerchant/wiki/Installation:-Linux:-Heroku)
-    - [Raspberry Pi OS](https://github.com/jef/nvidia-snatcher/wiki/Installation:-Linux:-Raspberry-Pi-OS)
-- [Windows](https://github.com/jef/nvidia-snatcher/wiki/Installation:-Windows)
+> :point_right: For the official documentation, go to https://jef.codes/streetmerchant/
+
+This wiki serves as community knowledge base. Users can give helpful tips to other users about installation and other things. Feel free to contribute.
