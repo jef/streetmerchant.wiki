@@ -8,8 +8,8 @@
 - Type `CD streetmerchant`
 - Type `npm install`
 - Navigate to the newly created `C:\streetmerchant\` in Windows Explorer
-- Type `COPY .env-example .env`
-- Edit `.env` file to your liking using notepad or similar and save
+- Type `COPY dotenv-example dot`
+- Edit `dotenv` file to your liking using notepad or similar and save
     - More on this on https://jef.codes/streetmerchant/getting-started/#customization
 - In Windows Command Prompt type `npm run start` from the `C:\streetmerchant\` directory
 
@@ -29,8 +29,8 @@ This is required to make audio notifications work in Windows
 - Download [cmdmp3 binaries](http://www.mailsend-online.com/wp/cmdmp3new.zip)
 - Extract all .exe files directly into your `C:\streetmerchant\`
 - Place your notification sound in your `C:\streetmerchant\`
-- Update your `.env` to include `PLAY_SOUND=soundname.wav` (supported file types: wav, mp3, flac)
-- Save your `.env`
+- Update your `dotenv` to include `PLAY_SOUND=soundname.wav` (supported file types: wav, mp3, flac)
+- Save your `dotenv`
 - Restart the bot with <kbd>Ctrl</kbd> + <kbd>C</kbd> then `npm start run`
 
 ### Extras
