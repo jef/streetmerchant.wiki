@@ -8,7 +8,7 @@
 - Type `CD streetmerchant`
 - Type `npm install`
 - Navigate to the newly created `C:\streetmerchant\` in Windows Explorer
-- Type `COPY dotenv-example dot`
+- Type `COPY dotenv-example dotenv`
 - Edit `dotenv` file to your liking using notepad or similar and save
     - More on this on https://jef.codes/streetmerchant/getting-started/#customization
 - In Windows Command Prompt type `npm run start` from the `C:\streetmerchant\` directory
