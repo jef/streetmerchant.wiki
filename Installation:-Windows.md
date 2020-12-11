@@ -39,4 +39,4 @@ It may be helpful to show file extensions. Winzip has a [good article](https://s
 
 ---
 
-For further customization, visit the [`README.md#customization`](https://github.com/jef/streetmerchant#customization) for the most up-to-date settings.
+For further customization, visit the https://jef.codes/streetmerchant/getting-started/#customization for the most up-to-date settings.
