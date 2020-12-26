@@ -1,4 +1,4 @@
-> From https://github.com/jef/streetmerchant/discussions/1428#discussioncomment-233296
+> From https://github.com/jef/streetmerchant/discussions/1428#discussioncomment-233296 by [@rmp5s](https://github.com/rmp5s)
 
 So...you wanna unRAID it up, eh?  Well...ya gotta ask yourself..."do I feel lucky?"  Well...do ya?  
 
