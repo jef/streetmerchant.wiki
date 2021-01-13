@@ -61,7 +61,6 @@ Copy and paste the following code into Twitch_Auto.js (or any name of choosing):
 > }   
 > async function processLineByLine() {
 >   const fileStream = fs.createReadStream(path.join(__basedir, '.env'));
-
 >   const rl = readline.createInterface({
 >     input: fileStream,
 >     crlfDelay: Infinity
@@ -72,7 +71,6 @@ Copy and paste the following code into Twitch_Auto.js (or any name of choosing):
 > 			let searchString1 = 'TWITCH_ACCESS_TOKEN';
 > 			let re1 = new RegExp('^.*' + searchString1 + '.*$', 'gm');
 > 			let formatted1 = data.replace(re1, 'TWITCH_ACCESS_TOKEN=' + access_token);
-
 > 		fs.writeFile(path.join(__basedir, '.env'), formatted1, 'utf8', function(err) {
 > 			if (err) return console.log(err);
 > 			});
@@ -80,13 +78,11 @@ Copy and paste the following code into Twitch_Auto.js (or any name of choosing):
 > 	  foundatoken=true;	
 >       await sleep(1000);
 >     }
-
 > 	if(line.includes('TWITCH_REFRESH_TOKEN')){
 > 		fs.readFile(path.join(__basedir, '.env'), 'utf8', function(err, data) {
 > 			let searchString2 = 'TWITCH_REFRESH_TOKEN';
 > 			let re2 = new RegExp('^.*' + searchString2 + '.*$', 'gm');
 > 			let formatted2 = data.replace(re2, 'TWITCH_REFRESH_TOKEN=' + refresh_token);
-
 > 		fs.writeFile(path.join(__basedir, '.env'), formatted2, 'utf8', function(err) {
 > 			if (err) return console.log(err);
 > 			});
@@ -94,10 +90,7 @@ Copy and paste the following code into Twitch_Auto.js (or any name of choosing):
 > 	  foundatoken=true;	
 >       await sleep(1000);
 >     }
-
-
 > }
-
 > if (foundatoken==false){
 > 	
 > 		fs.appendFile(path.join(__basedir, '.env'), "\n" + 'TWITCH_ACCESS_TOKEN=' + access_token, function (err) {
@@ -118,7 +111,6 @@ Copy and paste the following code into Twitch_Auto.js (or any name of choosing):
 > 		})
 > 	}
 > }
-
 > fs.copyFile('dotenv','.env', (err) => { if (err) throw err;});
 > require('dotenv').config();
 > const atoken = process.env.TWITCH_ACCESS_TOKEN;
@@ -135,7 +127,6 @@ Copy and paste the following code into Twitch_Auto.js (or any name of choosing):
 >   console.log('TWITCH_CLIENT_SECRET: ' + csec);
 >   console.log('TWITCH_CHANNEL: ' + chan);
 >   console.log('--Getting Access Token and Refresh Token--');
-
 > const file = fs.createWriteStream(filePath);
 > const request = http.get(url, (response) => {response.pipe(file);});
 > (async () => {
@@ -178,7 +169,6 @@ Copy and paste the following code into Twitch_Auto.js (or any name of choosing):
 > 	}
 > 		
 > } 
-
 > 	await sleep(2500);
 >     const certFilePath = path.join(__basedir, 'cacert.pem')
 >     const tlsData = tls.rootCertificates.join('\n')
@@ -192,7 +182,6 @@ Copy and paste the following code into Twitch_Auto.js (or any name of choosing):
 >     if (err) {
 >         throw err;
 >     }
-
 >     console.log("File is deleted.");
 > });
 >     }
@@ -214,11 +203,9 @@ Copy and paste the following code into Twitch_Auto.js (or any name of choosing):
 >   console.log('--New Parameters obtained in script--');
 >   console.log('TWITCH_ACCESS_TOKEN: ' + access_token);
 >   console.log('TWITCH_REFRESH_TOKEN: ' + refresh_token);
-
 > const ok = await yesno({
 >     question: 'Do you want to update dotenv?'
 > });
-
 > if (ok==true){
 > 	console.log('Creating dotenv.bak...');
 > 	fs.copyFile('dotenv','dotenv.bak', (err) => { if (err) throw err;});
@@ -228,10 +215,7 @@ Copy and paste the following code into Twitch_Auto.js (or any name of choosing):
 > 	console.log('Test Twitch Notifications with: npm run test:notification');
 > 	process.exit();
 > }
-
 > })(); 
-
-
 > }
 > else
 > {
