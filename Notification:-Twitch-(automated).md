@@ -28,9 +28,9 @@ From there, you should get the TWITCH_CLIENT_ID, TWITCH_CLIENT_SECRET, and TWITC
 
 Add the three lines to your 'dotenv' file and save your file.
 
-TWITCH_CLIENT_ID=<your client id>
-TWITCH_CLIENT_SECRET=<your twitch secret>
-TWITCH_CHANNEL=<your twitch channel/username>
+TWITCH_CLIENT_ID=_your client id_
+TWITCH_CLIENT_SECRET=_your twitch secret_
+TWITCH_CHANNEL=_your twitch channel/username_
 
 My script requires puppeteer, dotenv, readline, yesno, querystring, and node-libcurl (apologies, but this is my first NODE.js script ever), so please make sure you install the necessary dependencies
 
