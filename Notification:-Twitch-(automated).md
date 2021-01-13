@@ -4,7 +4,7 @@ I have struggled with the Twitch Notifications myself; going through the OAUTH2 
 
 Here are the features/How it works rundown:
 
-* The code will create a copy of your dotenv to (.env) and check it for TWITCH_CLIENT_ID, TWITCH_CLIENT_SECRET, and TWITCH_CHANNEL entried. 
+* The code will create a copy of your dotenv to (.env) and check it for TWITCH_CLIENT_ID, TWITCH_CLIENT_SECRET, and TWITCH_CHANNEL entries. 
 * If it finds the codes, it will proceed to direct you to the proper login site on https://id.twitch.tv with rights chat:edit and chat:read as required by streetmerchant (saving the session in ./user_data to make re-getting the token easy)
 * The script will automatically extract the code Query Parameter from either the redirect (new session) or the target (saved session - no login). 
 * The script then proceeds to obtain current mozilla certificate from [https://curl.se/docs/caextract.html](https://curl.se/docs/caextract.html) and sends the POST with the proper TWITCH AUTH parameters to automatically obtain TWITCH_ACCESS_TOKEN and TWITCH_REFRESH_TOKEN and either replace the token in the copied .env file, or append to it. 
