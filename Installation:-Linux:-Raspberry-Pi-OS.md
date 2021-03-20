@@ -16,9 +16,10 @@ sudo apt install git nodejs
 Unfortunately, the Raspberry Pi Zero is an arm6l device, so Node is not officially supported after v10. So, we need to install Node 15 via the [Node.js Unofficial Builds Project](https://unofficial-builds.nodejs.org/).
 
 ```sh
-wget https://unofficial-builds.nodejs.org/download/release/v15.12.0/node-v15.12.0-linux-armv6l.tar.gz
-tar -xzf node-v15.12.0-linux-armv6l.tar.gz
-sudo cp -r node-v15.12.0-linux-armv6l/* /usr/local/
+export NODE_VERSION="v15.12.0"
+curl -LO "https://unofficial-builds.nodejs.org/download/release/${NODE_VERSION}/node-${NODE_VERSION}-linux-armv6l.tar.gz"
+tar -xzf "node-${NODE_VERSION}-linux-armv6l.tar.gz"
+sudo cp -r "node-${NODE_VERSION}-linux-armv6l/*" /usr/local/
 ```
 
 ### Installation
