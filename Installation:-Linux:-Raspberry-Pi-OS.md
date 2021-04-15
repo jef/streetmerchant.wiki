@@ -24,7 +24,7 @@ sudo cp -r "node-${NODE_VERSION}-linux-armv6l/*" /usr/local/
 
 ### Installation
 
-Configure following before typing `npm run start` to start:
+Configure following by running the commands below before typing `npm run start` to start:
 
 ```sh
 which chromium
