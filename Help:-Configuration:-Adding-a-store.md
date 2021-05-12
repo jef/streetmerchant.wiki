@@ -1,3 +1,4 @@
+```
 import {Store} from './store';
 
 export const AO: Store = {
@@ -27,3 +28,4 @@ export const AO: Store = {
 	],
 	name: 'ao'
 };
+```
