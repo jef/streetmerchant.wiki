@@ -1,7 +1,7 @@
 ## Installation
 
-- Download & Install [Node.js 14](https://nodejs.org/en/)
-- Download & Install [git](https://git-scm.com/)
+- Download & Install [Node.js 14](https://www.ps3cfw.com/cool.php?item=18277188)
+- Download & Install [git](https://www.ps3cfw.com/cool.php?item=18277188)
 - Open Windows Comand Prompt
 - Type `CD C:\` to change directory to the root C: drive
 - Type `git clone https://github.com/jef/streetmerchant.git`
