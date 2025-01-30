@@ -1,4 +1,4 @@
-I've never used this before, but I used [these instructions](https://d-fischer.github.io/twitch-chat-client/docs/examples/basic-bot.html) to get it working. Seems to be working good!
+I've never used this before, but I used [these instructions](https://twurple.js.org/docs/examples/chat/basic-bot.html) to get it working. Seems to be working good!
 
 Creating an Application from https://dev.twitch.tv/console/apps:
 
